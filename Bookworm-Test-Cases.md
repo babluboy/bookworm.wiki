@@ -1,1 +1,0 @@
-- [x]  Right Click Icon in Slingshot and on Dock to show the About menu and click to show the About Dialog
