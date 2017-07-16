@@ -1,10 +1,8 @@
 # Bookworm Release Checklist
-1. Library Related Functionality
-1 [x] xx
-
-2 [ ] xx
-
-3 [ ] xx
+Library Related Functionality
+- [x] xx
+- [ ] xx
+- [ ] xx
 
 ***
 Reading Related Functionality
