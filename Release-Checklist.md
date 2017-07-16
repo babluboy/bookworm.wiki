@@ -1,7 +1,7 @@
 # Bookworm Release Checklist
 ***
 Library Related Functionality
-- [ ] xx
+- [x] xx
 - [ ] xx
 - [ ] xx
 ***
